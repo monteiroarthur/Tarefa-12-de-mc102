@@ -1,0 +1,19 @@
+infos:
+    Mapa representado por uma matriz:
+        '.': representa um caminho seguro, onde o gato pode andar sem perder vidas.
+        'X': representa uma armadilha mortal, onde o gato perde uma vida.
+        '#': representa um obstáculo intransponível, onde o gato não pode passar.
+        'C': representa a casa do gato, onde ele pode chegar para vencer o jogo.
+        'G': representa a posição inicial do gato.
+    Entrada:
+        N: numero de linhas da matriz
+        M: numero de movimentos do gato
+        Movimentos:
+            N: uma celula para cima
+            S: uma celula para baixo
+            O: uma celula para esquerda
+            L: uma celula para a direita
+    Todos os movimentos após a vitória ou morte do gato devem ser ignorados
+    O gato vence qunado chega em casa (C) com vida
+    Quando o gato passa pela armadilha a mesma não desaparece
+
